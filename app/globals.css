@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050107;
+  --foreground: #f6f6f7;
+  --muted: rgba(255, 255, 255, 0.62);
+  --card: rgba(255, 255, 255, 0.05);
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: rgba(244, 63, 94, 0.3);
+  color: white;
+}
+
+a,
+button {
+  transition-property: color, background-color, border-color, opacity, box-shadow,
+    transform;
+  transition-duration: 200ms;
+}
+
+.glass-panel {
+  backdrop-filter: blur(24px);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
